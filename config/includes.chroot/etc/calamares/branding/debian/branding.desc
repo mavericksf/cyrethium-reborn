@@ -1,0 +1,39 @@
+---
+componentName:   debian
+welcomeStyleCalamares: true
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 800px,580px
+windowPlacement: center
+
+strings:
+    productName:         Cyrethium Reborn
+    shortProductName:    Cyrethium Reborn
+    version:             2026 (Debian 13 Trixie)
+    shortVersion:        Trixie
+    versionedName:       Cyrethium Reborn
+    shortVersionedName:  Cyrethium Reborn
+    bootloaderEntryName: Cyrethium Reborn
+    productUrl:          https://github.com/mavericksf/cyrethium-reborn
+    supportUrl:          https://github.com/mavericksf/cyrethium-reborn/issues
+    knownIssuesUrl:      https://github.com/mavericksf/cyrethium-reborn/issues
+    releaseNotesUrl:     https://github.com/mavericksf/cyrethium-reborn
+    donateUrl:           https://github.com/mavericksf/cyrethium-reborn
+
+sidebar: widget
+navigation: widget
+
+images:
+    productLogo:         "logo.png"
+    productIcon:         "logo.png"
+    productWelcome:      "welcome.png"
+
+slideshow:               "show.qml"
+
+style:
+   SidebarBackground:    "#000748"
+   SidebarText:          "#FFFFFF"
+   SidebarTextCurrent:   "#fbfbfb"
+   SidebarBackgroundCurrent: "#000748"
+
+slideshowAPI: 2

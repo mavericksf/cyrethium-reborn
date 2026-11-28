@@ -11,3 +11,14 @@ fi
 
 echo "Cyrethium Reborn (Debian 13 Trixie)" > /etc/issue
 echo "Cyrethium Reborn (Debian 13 Trixie)" > /etc/issue.net
+
+for f in /usr/share/applications/install-debian.desktop /usr/share/applications/calamares-install-debian.desktop; do
+    if [ -f "$f" ]; then
+        sed -i 's|^Name=.*|Name=Install Cyrethium Reborn|' "$f"
+        sed -i 's|^GenericName=.*|GenericName=Cyrethium Reborn Installer|' "$f"
+        sed -i 's|^Comment=.*|Comment=Calamares — Installer for Cyrethium Reborn|' "$f"
+        if [ -f /usr/share/icons/cyrethium/install.png ]; then
+            sed -i 's|^Icon=.*|Icon=/usr/share/icons/cyrethium/install.png|' "$f"
+        fi
+    fi
+done
