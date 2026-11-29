@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="config/includes.chroot/etc/calamares/branding/debian/logo.png" alt="Cyrethium Reborn" width="180">
+</p>
+
 # Cyrethium Reborn
 
 > **Aviso:** Este é um **fork comunitário não oficial** e em estágio **beta**, criado para auditar, corrigir e modernizar o projeto descontinuado *Cyrethium GNU/Linux* (originalmente desenvolvido por `emk4sec`) sobre a base **Debian 13 (Trixie)**. Não há afiliação com o autor original.
