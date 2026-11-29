@@ -54,7 +54,7 @@ Abra uma **[Issue](https://github.com/mavericksf/cyrethium-reborn/issues)** rela
 ## Como Compilar a Própria ISO
 
 ```bash
-git clone [https://github.com/mavericksf/cyrethium-reborn.git](https://github.com/mavericksf/cyrethium-reborn.git)
+git clone https://github.com/mavericksf/cyrethium-reborn.git
 cd cyrethium-reborn
 ./build_iso.sh
 ```
